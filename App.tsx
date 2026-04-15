@@ -6,13 +6,17 @@ import { BottomSheetModalProvider } from '@gorhom/bottom-sheet';
 import { StatusBar } from 'expo-status-bar';
 import RootNavigator from './src/navigation/RootNavigator';
 import { cores } from './src/theme';
+import { purgarCacheExpirado } from './src/services/cacheService';
+import { preAquecer } from './src/services/atrativosPublicosService';
 
 export default function App() {
   const [pronto, setPronto] = useState(false);
 
   useEffect(() => {
-    // Inicialização mínima — sem banco local pois usamos Azure
-    // Aqui poderia inicializar cache offline se necessário
+    // Remove entradas expiradas do cache SQLite
+    purgarCacheExpirado().catch(() => {});
+    // Pré-aquece o cache dos 6 destinos em background (não bloqueia UI)
+    preAquecer().catch(() => {});
     setPronto(true);
   }, []);
 

@@ -19,7 +19,8 @@ import MapViewDirections from 'react-native-maps-directions';
 import * as Location from 'expo-location';
 import Svg, { Circle, Line, Path, Rect } from 'react-native-svg';
 import { RootStackParamList } from '../navigation/types';
-import { getAtracoes, Atracao, CategoriaAtracao } from '../data/atracoes';
+import { Atracao, CategoriaAtracao } from '../data/atracoes';
+import { buscarAtrativosParaDestino } from '../services/atrativosPublicosService';
 import { cores, espacamento, tipografia, bordas, sombras } from '../theme';
 
 // Android precisa dessa flag para LayoutAnimation funcionar
@@ -340,17 +341,22 @@ function CardAtracao({ atracao, onPress, indice }: CardAtracaoProps) {
 export default function DestinationDetailsScreen({ route, navigation }: Props) {
   const { resultado } = route.params;
   const { destino, sazonal, score_ajustado } = resultado;
-  const atracoes = getAtracoes(destino.id);
 
-  const [localizacaoUser, setLocalizacaoUser] = useState<{ latitude: number; longitude: number } | null>(null);
+  const [atracoes,          setAtracoes]          = useState<Atracao[]>([]);
+  const [localizacaoUser,   setLocalizacaoUser]   = useState<{ latitude: number; longitude: number } | null>(null);
   const [atracaoSelecionada, setAtracaoSelecionada] = useState<Atracao | null>(null);
   const [carregandoAtracoes, setCarregandoAtracoes] = useState(true);
 
-  // Simula delay de carregamento das atrações
+  // Carrega atrativos: cache SQLite → API MTUR → dados locais
   useEffect(() => {
-    const t = setTimeout(() => setCarregandoAtracoes(false), 900);
-    return () => clearTimeout(t);
-  }, []);
+    let cancelado = false;
+    setCarregandoAtracoes(true);
+    buscarAtrativosParaDestino(destino.id)
+      .then(lista => { if (!cancelado) setAtracoes(lista); })
+      .catch(() => {})
+      .finally(() => { if (!cancelado) setCarregandoAtracoes(false); });
+    return () => { cancelado = true; };
+  }, [destino.id]);
 
   // Solicita localização do usuário
   useEffect(() => {
@@ -407,7 +413,11 @@ export default function DestinationDetailsScreen({ route, navigation }: Props) {
         {/* Seção Pontos Imperdíveis */}
         <View style={estilos.secaoHeader}>
           <Text style={estilos.secaoTitulo}>Pontos Imperdíveis</Text>
-          <Text style={estilos.secaoSubtitulo}>{atracoes.length} atrações · toque para ver no mapa</Text>
+          <Text style={estilos.secaoSubtitulo}>
+            {carregandoAtracoes
+              ? 'Carregando dados públicos…'
+              : `${atracoes.length} atrações · toque para ver no mapa`}
+          </Text>
         </View>
 
         {carregandoAtracoes ? (
