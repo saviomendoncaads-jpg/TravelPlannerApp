@@ -1,0 +1,14 @@
+{
+  "name": "planner-viagens-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API — Planner Viagens BR",
+  "main": "index.js",
+  "scripts": {
+    "start": "func start",
+    "deploy": "func azure functionapp publish planner-viagens-api"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.12.0",
+    "mssql": "^12.2.1"
+  }
+}

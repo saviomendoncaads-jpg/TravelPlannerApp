@@ -1,0 +1,29 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente / segredos
+.env
+.env.local
+.env.*.local
+azure-functions/local.settings.json
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Build / cache
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp

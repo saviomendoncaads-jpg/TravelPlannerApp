@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Planner Viagens BR",
+    "slug": "planner-viagens-br",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1F3C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.plannerviagens.app",
+      "config": {
+        "googleMapsApiKey": "AIzaSyDxVmKcH7vxyjRRPQg8WLQRHN0DlzdB_pA"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1F3C"
+      },
+      "package": "com.plannerviagens.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCyL1DGEpjsLkQ2duKJfvvpa3CbCtOTFwg"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "O app usa sua localização para calcular rotas e mostrar destinos próximos."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "florianopolis",
+    "nome": "Florianópolis",
+    "estado": "Santa Catarina",
+    "sigla_estado": "SC",
+    "regiao": "sul",
+    "latitude": -27.5954,
+    "longitude": -48.5480,
+    "descricao": "Capital catarinense com 42 praias, gastronomia de frutos do mar e cultura açoriana.",
+    "populacao": 508826,
+    "altitude_metros": 3,
+    "tags": ["praia", "surf", "gastronomia", "família", "natureza"],
+    "pontos_logistica": [
+      { "id": "sc_sm_1", "nome": "Supermercado Angeloni Centro", "tipo": "supermercado", "latitude": -27.5901, "longitude": -48.5614, "avaliacao": 4.3 },
+      { "id": "sc_farm_1", "nome": "Farmácia Catarinense", "tipo": "farmacia", "latitude": -27.5920, "longitude": -48.5495, "avaliacao": 4.1 },
+      { "id": "sc_lav_1", "nome": "Lavanderia Express Floripa", "tipo": "lavanderia", "latitude": -27.5975, "longitude": -48.5520, "avaliacao": 4.5 }
+    ]
+  },
+  {
+    "id": "bonito",
+    "nome": "Bonito",
+    "estado": "Mato Grosso do Sul",
+    "sigla_estado": "MS",
+    "regiao": "centro_oeste",
+    "latitude": -21.1267,
+    "longitude": -56.4869,
+    "descricao": "Capital do ecoturismo brasileiro com rios de águas cristalinas e mergulho entre peixes.",
+    "populacao": 22523,
+    "altitude_metros": 300,
+    "tags": ["ecoturismo", "mergulho", "natureza", "aventura", "snorkel"],
+    "pontos_logistica": [
+      { "id": "ms_sm_1", "nome": "Mercado Central Bonito", "tipo": "supermercado", "latitude": -21.1243, "longitude": -56.4861, "avaliacao": 3.8 },
+      { "id": "ms_farm_1", "nome": "Farmácia São Paulo", "tipo": "farmacia", "latitude": -21.1255, "longitude": -56.4875, "avaliacao": 4.0 }
+    ]
+  },
+  {
+    "id": "jericoacoara",
+    "nome": "Jericoacoara",
+    "estado": "Ceará",
+    "sigla_estado": "CE",
+    "regiao": "nordeste",
+    "latitude": -2.7975,
+    "longitude": -40.5121,
+    "descricao": "Vila de pescadores transformada em paraíso do kitesurf com dunas e lagoas.",
+    "populacao": 17000,
+    "altitude_metros": 10,
+    "tags": ["kitesurf", "windsurf", "dunas", "pôr do sol", "praia", "nômade digital"],
+    "pontos_logistica": [
+      { "id": "ce_sm_1", "nome": "Mercadinho Jeri", "tipo": "supermercado", "latitude": -2.7970, "longitude": -40.5115, "avaliacao": 3.5 },
+      { "id": "ce_wifi_1", "nome": "WiFi Praça Central", "tipo": "wifi_publico", "latitude": -2.7972, "longitude": -40.5118, "gratuito": 1 }
+    ]
+  },
+  {
+    "id": "gramado",
+    "nome": "Gramado",
+    "estado": "Rio Grande do Sul",
+    "sigla_estado": "RS",
+    "regiao": "sul",
+    "latitude": -29.3778,
+    "longitude": -50.8769,
+    "descricao": "Serra Gaúcha com arquitetura europeia, chocolate artesanal e festival de cinema.",
+    "populacao": 37122,
+    "altitude_metros": 825,
+    "tags": ["frio", "gastronomia", "chocolate", "família", "romantic", "natal"],
+    "pontos_logistica": [
+      { "id": "rs_sm_1", "nome": "Zaffari Gramado", "tipo": "supermercado", "latitude": -29.3801, "longitude": -50.8755, "avaliacao": 4.4 },
+      { "id": "rs_farm_1", "nome": "Farmácia Panvel", "tipo": "farmacia", "latitude": -29.3785, "longitude": -50.8760, "avaliacao": 4.2 }
+    ]
+  },
+  {
+    "id": "chapada_diamantina",
+    "nome": "Chapada Diamantina",
+    "estado": "Bahia",
+    "sigla_estado": "BA",
+    "regiao": "nordeste",
+    "latitude": -12.4584,
+    "longitude": -41.3306,
+    "descricao": "Parque Nacional com cachoeiras, grutas, vales e trilhas para todos os níveis.",
+    "populacao": 28000,
+    "altitude_metros": 900,
+    "tags": ["trekking", "cachoeiras", "grutas", "aventura", "natureza"],
+    "pontos_logistica": [
+      { "id": "ba_sm_1", "nome": "Supermercado Lençóis", "tipo": "supermercado", "latitude": -12.5588, "longitude": -41.3896, "avaliacao": 3.7 }
+    ]
+  },
+  {
+    "id": "ouro_preto",
+    "nome": "Ouro Preto",
+    "estado": "Minas Gerais",
+    "sigla_estado": "MG",
+    "regiao": "sudeste",
+    "latitude": -20.3856,
+    "longitude": -43.5035,
+    "descricao": "Patrimônio Mundial da UNESCO com arquitetura barroca colonial e comida mineira.",
+    "populacao": 74000,
+    "altitude_metros": 1130,
+    "tags": ["história", "cultura", "patrimônio", "barroco", "comida mineira"],
+    "pontos_logistica": [
+      { "id": "mg_sm_1", "nome": "Supermercado Ouro Preto", "tipo": "supermercado", "latitude": -20.3840, "longitude": -43.5010, "avaliacao": 3.9 },
+      { "id": "mg_farm_1", "nome": "Farmácia Farminas", "tipo": "farmacia", "latitude": -20.3850, "longitude": -43.5025, "avaliacao": 4.1 }
+    ]
+  }
+]
